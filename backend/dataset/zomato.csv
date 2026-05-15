@@ -1,0 +1,151 @@
+name,online_order,book_table,rate,votes,approx_cost(for two people),listed_in(type),location
+Jalsa,Yes,Yes,4.1,775,800,Buffet,Banashankari
+Spice Elephant,Yes,No,4.1,787,800,Casual Dining,Banashankari
+San Churro Cafe,Yes,No,3.8,970,800,Cafe,Banashankari
+Addhuri Udupi Bhojana,No,No,3.7,89,300,Quick Bites,Banashankari
+Grand Village,No,No,3.8,166,600,Buffet,Basavanagudi
+La Pinoz Pizza,Yes,No,4.1,925,400,Quick Bites,Basavanagudi
+Fusion Resto,Yes,No,4.0,892,700,Casual Dining,BTM
+Corner House Ice Cream,Yes,No,4.1,1001,200,Desserts,BTM
+The Oberoi,Yes,Yes,4.6,1245,1500,Fine Dining,Brigade Road
+Toit,Yes,Yes,4.3,1876,800,Pub,Indiranagar
+Truffles,Yes,No,4.4,2516,500,Casual Dining,Koramangala
+CTR,No,No,4.4,2976,200,Quick Bites,Malleshwaram
+Meghana Foods,Yes,No,4.4,4968,500,Casual Dining,Koramangala
+Onesta,Yes,No,4.3,1541,400,Casual Dining,Koramangala
+Punjab Grill,Yes,Yes,4.2,891,1200,Casual Dining,UB City
+Flechazo,Yes,Yes,4.4,1234,1500,Fine Dining,Indiranagar
+Glen's Bakehouse,Yes,No,4.5,2345,400,Bakery,Koramangala
+Mainland China,Yes,Yes,4.1,1567,1100,Casual Dining,Koramangala
+Farzi Cafe,Yes,Yes,4.3,2130,1500,Casual Dining,UB City
+Vapour Pub and Brewery,Yes,Yes,4.2,3456,1000,Pub,Indiranagar
+The Black Pearl,Yes,Yes,4.1,890,1200,Bar,Koramangala
+Magnolia Bakery,Yes,No,4.0,1234,600,Bakery,Indiranagar
+1947,Yes,Yes,4.2,2345,1200,Casual Dining,Koramangala
+Chianti,Yes,Yes,4.1,876,1100,Fine Dining,Indiranagar
+AB's - Absolute Barbecues,Yes,Yes,4.3,4567,1500,Barbecue,Koramangala
+Daddy's Deli,Yes,No,4.2,1234,600,Cafe,Indiranagar
+Cafe Coffee Day,Yes,No,3.8,456,300,Cafe,BTM
+Social,Yes,No,4.1,3456,700,Bar,Koramangala
+The Permit Room,Yes,No,4.0,2345,800,Bar,Indiranagar
+36 Celsius,Yes,No,3.9,1234,600,Bar,Whitefield
+Shree Sagar,No,No,4.3,1890,200,Quick Bites,Malleshwaram
+Vidyarthi Bhavan,No,No,4.4,3456,150,Quick Bites,Basavanagudi
+SLV,No,No,4.1,1234,200,Quick Bites,Malleshwaram
+Airlines Hotel,No,No,4.2,2345,300,Quick Bites,Vasanthanagar
+Empire Restaurant,Yes,No,3.9,5678,400,Casual Dining,Brigade Road
+Biryani Blues,Yes,No,4.0,3456,500,Casual Dining,Koramangala
+Khan Saab,Yes,No,3.8,1234,400,Quick Bites,Koramangala
+Aromas of China,Yes,Yes,4.1,1567,1000,Casual Dining,Koramangala
+Foo,Yes,No,4.0,2345,700,Casual Dining,Indiranagar
+The Fatty Bao,Yes,Yes,4.2,3456,1200,Casual Dining,Indiranagar
+Hammered,Yes,No,3.9,1234,700,Bar,Indiranagar
+100 Feet,Yes,No,4.3,4567,800,Casual Dining,Indiranagar
+Sriracha,Yes,No,4.1,1234,600,Casual Dining,Whitefield
+Hops and Grain,Yes,Yes,4.2,2345,900,Pub,Indiranagar
+The Local,Yes,No,4.0,1890,700,Bar,Indiranagar
+Byg Brewski,Yes,No,4.4,6789,800,Pub,Sankey Road
+Prost Brew Pub,Yes,Yes,4.3,5678,900,Pub,Koramangala
+Windmill Craftworks,Yes,Yes,4.4,4567,900,Pub,Sadashivanagar
+Dyu Art Cafe,Yes,No,4.1,1234,500,Cafe,Koramangala
+Third Wave Coffee,Yes,No,4.3,3456,400,Cafe,Indiranagar
+Blue Tokai Coffee,Yes,No,4.3,2345,400,Cafe,Vasanthanagar
+Kalmane Coffee,Yes,No,4.2,1567,350,Cafe,Koramangala
+Cafe Noir,Yes,No,4.0,890,500,Cafe,Koramangala
+Hole in the Wall Cafe,Yes,No,4.1,1234,500,Cafe,Koramangala
+The Yoga House,Yes,No,4.0,567,600,Cafe,Indiranagar
+Bricklane,Yes,No,3.9,1234,600,Cafe,Whitefield
+Starbucks,Yes,No,4.1,2345,600,Cafe,Koramangala
+Coffee Bean and Tea Leaf,Yes,No,3.9,1234,600,Cafe,Koramangala
+The Brew Room,Yes,No,4.0,890,500,Cafe,Koramangala
+Matteo Coffea,Yes,No,4.2,1567,500,Cafe,Lavelle Road
+The Hidden Kitchen,Yes,No,4.3,2345,700,Casual Dining,Koramangala
+Punjabi by Nature,Yes,Yes,4.1,1234,1000,Casual Dining,Whitefield
+Olive Beach,Yes,Yes,4.4,4567,2000,Fine Dining,Indiranagar
+The Fisherman's Wharf,Yes,Yes,4.2,3456,1200,Casual Dining,JP Nagar
+Ebony,Yes,Yes,4.1,1890,2500,Fine Dining,UB City
+Karavalli,Yes,Yes,4.5,3456,2000,Fine Dining,Taj West End
+Grasshopper,Yes,Yes,4.3,1234,3000,Fine Dining,Indiranagar
+Jamavar,Yes,Yes,4.4,2345,3000,Fine Dining,Leela Palace
+Sous La Terre,Yes,Yes,4.2,890,3500,Fine Dining,Whitefield
+Caperberry,Yes,Yes,4.3,1567,2500,Fine Dining,Richmond Town
+Tatsu,Yes,Yes,4.4,2345,2000,Fine Dining,Indiranagar
+Ente Keralam,Yes,No,4.0,1234,500,Casual Dining,Koramangala
+Udupi Palace,Yes,No,3.9,890,300,Casual Dining,Koramangala
+Brahmin's Coffee Bar,No,No,4.3,2345,100,Quick Bites,Basavanagudi
+Veena Stores,No,No,4.2,1890,100,Quick Bites,Malleshwaram
+Thindi Beedi,No,No,4.1,1234,150,Quick Bites,Malleshwaram
+Upachar,No,No,4.0,890,200,Quick Bites,Malleshwaram
+Halli Mane,No,No,4.2,3456,300,Casual Dining,Brigade Road
+Sugarless,Yes,No,4.1,1234,400,Bakery,Indiranagar
+Smoor,Yes,No,4.3,2345,600,Bakery,Koramangala
+Nagarjuna,Yes,No,4.1,3456,500,Casual Dining,Residency Road
+Andhra Pradesh Kitchen,Yes,No,3.9,890,400,Casual Dining,Koramangala
+Hotel Pai,No,No,4.0,1234,250,Quick Bites,Rajajinagar
+New Modern Hotel,No,No,3.9,890,300,Casual Dining,Koramangala
+Kamath Family Restaurant,No,No,3.8,567,350,Casual Dining,Banashankari
+Hotel Srinidhi,No,No,3.7,345,250,Casual Dining,Rajajinagar
+Pallavi Tiffins,No,No,3.8,678,200,Quick Bites,Basavanagudi
+Darshini Hotels,No,No,4.0,1567,150,Quick Bites,Various
+Sukh Sagar,No,No,4.1,2345,200,Quick Bites,Shivajinagar
+Hotel Janatha,No,No,3.9,890,200,Quick Bites,BTM
+Grill Street,Yes,No,3.8,1234,400,Quick Bites,Koramangala
+Dominos Pizza,Yes,No,3.8,5678,400,Quick Bites,Koramangala
+Pizza Hut,Yes,No,3.7,4567,500,Quick Bites,BTM
+KFC,Yes,No,3.8,6789,300,Quick Bites,Koramangala
+McDonald's,Yes,No,3.7,7890,300,Quick Bites,Brigade Road
+Burger King,Yes,No,3.8,5678,300,Quick Bites,Koramangala
+Subway,Yes,No,3.9,4567,350,Quick Bites,Koramangala
+Wow Momo,Yes,No,3.9,3456,300,Quick Bites,Koramangala
+China Box,Yes,No,3.8,2345,350,Quick Bites,Koramangala
+Mainland China Express,Yes,No,3.9,1234,400,Quick Bites,Whitefield
+Faasos,Yes,No,3.8,3456,300,Quick Bites,BTM
+Box8,Yes,No,3.9,2345,350,Quick Bites,Koramangala
+Behrouz Biryani,Yes,No,4.1,4567,500,Casual Dining,Koramangala
+Biryani By Kilo,Yes,No,4.2,5678,600,Casual Dining,Koramangala
+Paradise Biryani,Yes,No,4.1,3456,400,Casual Dining,Shivajinagar
+Nagarjuna Biryani,Yes,No,4.0,2345,400,Casual Dining,Koramangala
+Makhani Da Dhaba,Yes,No,3.9,1234,500,Casual Dining,BTM
+Namma Veedu Mess,No,No,4.0,890,200,Quick Bites,Koramangala
+Samarth Mess,No,No,3.9,567,150,Quick Bites,BTM
+Anna Mess,No,No,3.8,456,150,Quick Bites,BTM
+RV Mess,No,No,3.8,345,150,Quick Bites,BTM
+Student Mess,No,No,3.7,234,100,Quick Bites,BTM
+Juice Junction,Yes,No,4.0,1234,200,Quick Bites,Koramangala
+Fresh Pressery,Yes,No,4.1,890,300,Cafe,Indiranagar
+Yoga Bar,Yes,No,4.2,1567,350,Cafe,Indiranagar
+Freshmenu,Yes,No,3.9,2345,400,Quick Bites,BTM
+Swiggy Pop,Yes,No,3.8,3456,250,Quick Bites,Koramangala
+Ammi's Biryani,Yes,No,4.1,2345,500,Casual Dining,Indiranagar
+Copper Chimney,Yes,Yes,4.2,3456,900,Casual Dining,Koramangala
+Barbeque Nation,Yes,Yes,4.3,5678,1200,Barbecue,Koramangala
+Absolute Barbecues,Yes,Yes,4.2,4567,1200,Barbecue,Whitefield
+Horn OK Please,Yes,No,4.1,3456,700,Casual Dining,Indiranagar
+Fava,Yes,Yes,4.2,2345,1200,Fine Dining,UB City
+Graze & Grain,Yes,Yes,4.3,1234,2000,Fine Dining,Indiranagar
+The Fatty Bao Whitefield,Yes,Yes,4.1,890,1200,Casual Dining,Whitefield
+Loading Bao,Yes,No,4.0,1234,600,Casual Dining,Koramangala
+Cafe 1947,Yes,No,4.1,890,600,Cafe,Koramangala
+Big Pitcher,Yes,Yes,4.1,2345,800,Pub,Whitefield
+Biere Club,Yes,Yes,4.2,3456,900,Pub,Lavelle Road
+Arbor Brewing Company,Yes,Yes,4.1,2345,900,Pub,Indiranagar
+Murphy's Brewhouse,Yes,Yes,4.0,1234,800,Pub,Koramangala
+Taproom,Yes,Yes,4.1,1890,900,Pub,Sadashivanagar
+Hammered Koramangala,Yes,No,3.9,1234,700,Bar,Koramangala
+Roxie,Yes,No,4.0,890,700,Bar,Indiranagar
+Pecos,Yes,No,3.9,1567,600,Bar,Brigade Road
+Hard Rock Cafe,Yes,Yes,4.0,3456,1200,Bar,Koramangala
+The 13th Floor,Yes,Yes,4.1,2345,1500,Bar,MG Road
+The Skyye,Yes,Yes,4.2,3456,1500,Bar,UB City
+Fly High Restaurant,Yes,Yes,4.0,1234,1200,Bar,Whitefield
+Paul's Bakery,Yes,No,4.1,2345,500,Bakery,Indiranagar
+Lavonne,Yes,No,4.4,3456,600,Bakery,Koramangala
+Dum Pukht,Yes,Yes,4.3,1890,1500,Fine Dining,ITC Windsor
+Nandhini Hotel,No,No,4.0,2345,400,Casual Dining,Rajajinagar
+Kadamba,No,No,3.9,1234,350,Casual Dining,Yeshwanthpur
+Madurai Mess,No,No,3.8,890,250,Quick Bites,Koramangala
+Shanthi Sagar,No,No,4.0,1567,300,Quick Bites,Rajajinagar
+Hotel Suvarna,No,No,3.8,678,200,Quick Bites,BTM
+Gokul Oottupura,No,No,4.1,1234,200,Quick Bites,BTM
+MTR 1924,No,Yes,4.5,4567,500,Casual Dining,Lalbagh
+Lakeview Milk Bar,No,No,4.2,2345,200,Quick Bites,Ulsoor
