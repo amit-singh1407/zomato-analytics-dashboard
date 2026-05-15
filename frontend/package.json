@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://UjjwalKumarKannojiya.github.io/zomato-dashboard/",
+  "homepage": "https://amit-singh1407.github.io/zomato-analytics-dashboard/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

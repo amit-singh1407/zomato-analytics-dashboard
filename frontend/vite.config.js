@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: '/zomato-dashboard/', // Base path for GitHub Pages
+  base: '/zomato-analytics-dashboard/', // Base path for GitHub Pages
 })
